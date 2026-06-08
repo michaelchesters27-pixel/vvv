@@ -1,0 +1,16 @@
+{
+  "name": "xauusd-smart-money-machine-v1",
+  "version": "1.4.1",
+  "private": true,
+  "description": "XAUUSD Smart Money Machine V1.4 with liquidity radar, visual-only DXY Dollar Pressure panel, locked M5 plotting zones, and closed-candle stability.",
+  "engines": {
+    "node": "20.x",
+    "npm": ">=10 <11"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('XAUUSD Smart Money Machine V1.4: DXY visual add-on static build ready')\"",
+    "start": "node -e \"console.log('Static Netlify project - no local server required')\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
